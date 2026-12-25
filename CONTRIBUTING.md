@@ -7,7 +7,7 @@ contributions are welcome.
 ## Getting set up
 
 ```bash
-git clone https://github.com/BaraaLazkani/birds-from-captions.git
+git clone https://github.com/Humam-Yehi/birds-from-captions.git
 cd birds-from-captions
 pip install torch diffusers transformers accelerate peft gradio tensorboard
 python scripts/prepare_data.py     # downloads CUB and builds the latent caches
